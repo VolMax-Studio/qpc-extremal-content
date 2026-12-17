@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you cite this preprint, please cite the following record."
+title: "Sharp Content Discrepancy Bounds in Quadratic Orders and Extremizers at Split Primes"
+type: article
+authors:
+  - family-names: Nestorov
+    given-names: Ivan
+version: "1.0"
+date-released: 2026-12-17
+repository-code: "https://github.com/VolMax-Studio/qpc-extremal-content"

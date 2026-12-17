@@ -1,0 +1,230 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=30mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\OO}{\mathcal O_K}
+\newcommand{\vp}{v_p}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\ord}{\operatorname{ord}}
+\title{Sharp Content Discrepancy Bounds in Quadratic Orders and Extremizers at Split Primes}
+\author{Ivan Nestorov}
+\date{17 December 2026 --- Preprint, version 1.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(R_f=\Z+f\OO\) be an order in a quadratic number field, let \(p\) be a rational prime, and put \(h=v_p(f)\). For a product of \(m\ge2\) nonzero elements not divisible by \(p\) in \(R_f\), we compare the exponent of rational \(p\)-divisibility of the product with the subset sums of the individual norm valuations. The maximum discrepancy is \((m-1)h\) at a split prime and \(h\) otherwise. The split upper bound follows inductively from the two-factor case, which substantially overlaps classical ideal arithmetic. When \(h>0\), the bounds are attained by elements of positive norm valuation not divisible in the order by any integer greater than one. For split \(p\), \(m\ge3\) and \(h>0\), we classify the products attaining the bound: each factor is divisible by \(p^h\) but not by \(p^{h+1}\) in the maximal order and, after dividing by \(p^h\), has valuation at exactly one prime above \(p\) of at least \(2(m-2)h\). Either the same prime occurs for all factors, or the larger total valuation occurs at a prime supporting just one factor and exceeds the other total by at least \(2(m-2)h\). The least sum of norm valuations of such products is \(2m(m-1)h\), and the least when both primes occur is \(4(m-1)^2h\). We give elementary proofs and attaining constructions.
+\end{abstract}
+
+\section{Introduction and notation}
+The arithmetic of nonmaximal quadratic orders has a classical ideal-theoretic description. In particular, Butts and Pall \cite{BP72} give exact multiplication and divisor-counting laws for ideals at primes dividing the conductor; see their Lemmas 3--4 and Theorems 1--3. Modern treatments of ideal monoids include Brantner, Geroldinger and Reinhart \cite[Propositions 3.1--3.3]{BGR}. We consider a different optimization question about products of elements. Our purpose is to record explicit extremal bounds and their equality cases, not to introduce a new local arithmetic or claim historical priority for the underlying product law.
+
+Fix a quadratic number field \(K\), a positive integer \(f\), and a rational prime \(p\). Put \(R=R_f=\Z+f\OO\), \(h=\vp(f)\). Choose an integral basis \((1,\omega)\) of \(\OO\), with \(\omega^2-T\omega+D=0\), where \(T,D\in\Z\). For a nonzero element \(\alpha=a+fb\omega\in R\), define
+\[
+ t(\alpha)=\max\{j\ge0:\alpha\in p^jR\},\qquad
+ c(\alpha)=\max\{j\ge0:\alpha\in p^j\OO\}.
+\]
+Thus \(t(\alpha)=\vp(\gcd(a,b))\) and \(c(\alpha)=\vp(\gcd(a,fb))\). We use \(\vp(0)=+\infty\) for individual coordinates, not for norms of nonzero field elements. Local primitivity means \(t(\alpha)=0\). Global primitivity means that \(\alpha\notin qR\) for every integer \(q>1\), equivalently \(\gcd(a,b)=1\). Let \(v(\alpha)=\vp(|N_{K/\Q}(\alpha)|)\). The field norm is the determinant of multiplication by \(\alpha\) on \(K\) over \(\Q\). In a \(\Z\)-basis of either \(\alpha\)-stable lattice \(R\) or \(\OO\), the matrix represents that same rational linear map; thus the integral norm equals the field norm.
+
+For nonzero locally primitive \(\alpha_1,\ldots,\alpha_m\), \(m\ge2\), write
+\[
+ \beta=\prod_i\alpha_i,\quad t=t(\beta),\quad C=c(\beta),\quad
+ v_i=v(\alpha_i),\quad V=\sum_i v_i.
+\]
+Let
+\[
+ S(\mathbf v)=\left\{\sum_{i\in I}v_i:I\subseteq\{1,\ldots,m\}\right\},
+ \qquad
+ B(\mathbf v)=\{\min(s,V-s):s\in S(\mathbf v)\}.
+\]
+The discrepancy is \(\delta=\dist(t,B(\mathbf v))\). Since \(t\le C\le V/2\), symmetry of subset sums gives
+\begin{equation}\label{eq:sym}
+ B(\mathbf v)=S(\mathbf v)\cap[0,V/2],\qquad
+ \delta=\dist(t,S(\mathbf v)).
+\end{equation}
+Indeed, reflection of a sum \(s>V/2\) to \(V-s\) cannot increase its distance to \(t\). This permits the use of arbitrary subset sums in proofs.
+
+The reference spectrum is a combinatorial benchmark, not a claimed description of the contents attainable by products in \(R\). Its interpretation in the maximal order is proved below.
+
+\section{Local arithmetic}
+Completion at \(p\) preserves all rational \(p\)-divisibility tests in the two integral bases. In particular,
+\[
+ R\otimes\Z_p=\Z_p+p^h(\OO\otimes\Z_p).
+\]
+For any nonzero \(\beta\in R\), \(t(\beta)\le c(\beta)\le t(\beta)+h\). This follows directly from the coordinate formulas.
+
+At a split prime the completed maximal order is \(\Z_p\times\Z_p\), and the completed order is
+\[
+ R_p=\{(x,y)\in\Z_p^2:x\equiv y\pmod {p^h}\}.
+\]
+The two coordinates are evaluation at the two \(p\)-adic roots of the minimal polynomial of \(\omega\). This is the standard split completion, valid also at \(p=2\): since \(\OO=\Z[\omega]\), the Dedekind--Kummer theorem identifies split primes with two distinct roots of the reduced minimal polynomial. These lift by Hensel's lemma, and evaluation gives an isomorphism by the Chinese remainder theorem. For \((x,y)\) representing a nonzero field element, both components are nonzero. Consequently
+\begin{equation}\label{eq:content}
+ c=\min(\vp(x),\vp(y)),\quad v=\vp(x)+\vp(y),\quad
+ t=\min(c,\vp(x-y)-h).
+\end{equation}
+The last equality follows by testing membership in \(p^jR_p\).
+
+For each factor write \(c_i=c(\alpha_i)\) and
+\[
+ u_i^+=\vp(x_i)-c_i,\qquad
+ u_i^-=\vp(y_i)-c_i,\qquad u_i=u_i^++u_i^-=v_i-2c_i .
+\]
+At most one of \(u_i^\pm\) is positive. These are valuations of the normalized element \(p^{-c_i}\alpha_i\) at the two primes over \(p\), with orientation labels interchangeable. Local primitivity implies \(0\le c_i\le h\). If \(u_i>0\), the two component valuations are unequal, hence \(\vp(x_i-y_i)=c_i\); equation \eqref{eq:content} gives \(c_i=h\).
+
+Put \(A_+=\sum_i u_i^+\) and \(A_-=\sum_i u_i^-\). At a split prime an extremizer is a family with \(\delta=(m-1)h\); it is mixed if \(A_+,A_->0\). The orientation of a positive residual depth is the prime at which it is supported. Componentwise multiplication gives
+\begin{equation}\label{eq:product}
+ C=\sum_i c_i+\min(A_+,A_-),\quad C-h\le t\le C,
+ \qquad A_+\ne A_-\ \Longrightarrow\ t=C-h.
+\end{equation}
+
+\begin{lemma}[Subset-sum gap]\label{lem:gap}
+For nonnegative integer weights \(v_i\), every integer \(z\in[0,V]\) is at distance at most \(\lfloor\max_i v_i/2\rfloor\) from \(S(\mathbf v)\).
+\end{lemma}
+\begin{proof}
+The successive partial sums in any ordering form a nondecreasing chain from zero to \(V\), with steps at most \(\max_i v_i\). In a gap of integer length \(L\), the nearest endpoint is at most \(\lfloor L/2\rfloor\) away.
+\end{proof}
+
+\section{Split primes: bound and equality classification}
+\begin{theorem}\label{thm:split}
+Let \(p\) be split, \(m\ge2\), \(h\ge0\), and \(\alpha_1,\ldots,\alpha_m\in R\) be nonzero with \(t(\alpha_i)=0\). Then \(\delta\le(m-1)h\).
+\end{theorem}
+\begin{proof}
+If \(h=0\), all \(c_i=0\) and \(t=C=\min(A_+,A_-)\in B(\mathbf v)\). Assume \(h>0\), and exchange orientations so \(A_+\le A_-\).
+Let \(I_+,I_-,I_0\) index respectively the factors with positive \(u_i^+\), positive \(u_i^-\), and zero \(u_i\). Write \(k_\pm=|I_\pm|\), \(k_0=|I_0|\), \(\sigma=\sum_{I_0}c_i\le k_0h\).
+
+If \(A_+=A_-=0\), all \(v_i=2c_i\le2h\); Lemma \ref{lem:gap} gives \(\delta\le h\).
+If \(A_+=0<A_-\), equation \eqref{eq:product} gives \(t=\sigma+(k_--1)h\le(m-1)h\); use the reference value zero.
+
+If \(0<A_+\le A_-\), the subset sum \(W_+=2hk_++A_+\) satisfies
+\[
+ \sigma+h(k_--k_+-1)\le t-W_+\le\sigma+h(k_--k_+).
+\]
+The lower endpoint is at least \(-hk_+\), because \(k_-\ge1\); the upper is at most \(h(m-2k_+)\). Since \(1\le k_+\le m-1\), these give
+\[
+ -(m-1)h\le t-W_+\le(m-2)h .
+\]
+Now apply \eqref{eq:sym}.
+\end{proof}
+
+\begin{remark}[Induction from two factors]
+For a prefix of length \(k\), let its norm weight be \(W\) and its content be \(t\). Dividing its product by \(p^t\) gives a locally primitive element of weight \(W-2t\). With a new factor of weight \(v\), the case \(m=2\) puts the new content within \(h\) of \(t\) or \(g(t)=\min(W-t,t+v)\). For each old balanced reference value \(b\), both \(b\) and \(g(b)\) are new balanced reference values (fold the subset sums \(b\) and \(b+v\)). The map \(g\) is 1-Lipschitz. Choosing a nearest old reference value proves that the discrepancy grows by at most \(h\) at each step. This yields the same upper bound, starting with a single factor of content zero. The argument includes norm-zero weights.
+\end{remark}
+
+\begin{theorem}[Split extremizers]\label{thm:class}
+Suppose \(p\) is split, \(m\ge3\), \(h\ge1\), and \(\alpha_i\in R\setminus\{0\}\) with \(t(\alpha_i)=0\) for every \(i\). Put \(E=(m-1)h\), \(U=2(m-2)h\). The equality \(\delta=E\) holds if and only if all factors have
+\[
+ c_i=h,\qquad u_i\ge U
+\]
+and, after exchanging the two primes if necessary, one of the following holds:
+\begin{enumerate}
+\item All residual depths have the same orientation.
+\item Both orientations occur; the orientation of larger total depth consists of exactly one factor, and its total \(A_-\) satisfies \(A_-\ge A_++U\).
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Use the three cases from Theorem \ref{thm:split}. The zero-total case is impossible since \(h<E\).
+If \(A_+=0<A_-\), the estimate \(\delta\le t\le E\) forces \(t=E\), and \(\sigma=k_0h\) forces all \(c_i=h\). Every weight is now positive. A weight strictly between zero and \(2E\) would be a subset sum at distance less than \(E\) from \(t\). Thus \(v_i\ge2E\), or \(u_i\ge U\). Since \(U>0\), no zero-depth factors remain. Conversely these conditions give \(t=E\); every nonzero subset sum is at least \(2E\), so \(\delta=E\).
+
+If \(0<A_+\le A_-\), equality requires \(t-W_+=-E\), since the opposite endpoint is at most \((m-2)h\). Indeed, \(t-W_+\ge\sigma+h(k_--k_+-1)\ge-hk_+\ge-E\). Equality in every link forces \(k_+=m-1\), \(k_-=1\), \(k_0=0\), and \(t=C-h=E+A_+\). All \(c_i=h\). Denote the unique opposite weight by \(R_*=2h+A_-\), and the sum of the other weights by \(L=2E+A_+=t+E\). By \eqref{eq:sym}, no subset sum may lie strictly between \(A_+\) and \(L\). For each of the \(m-1\) factors, omitting just its weight from \(L\) gives a subset sum strictly less than \(L\); it must be at most \(A_+\). Thus \(v_i\ge2E\), or \(u_i\ge U\), in the group of size \(m-1\). Since \(R_*>A_+\), the same exclusion forces \(R_*\ge L\), that is \(A_-\ge A_++U\). This also implies that the singleton has depth at least \(U\), and \(A_->A_+\).
+
+Conversely assume the mixed structural conditions. Then \(A_->A_+\), \(t=E+A_+\), \(L=t+E\), \(R_*\ge L\). Any subset containing the singleton has sum at least \(L\). Among subsets omitting it, the full group has sum \(L\), while a proper subset omits at least one occurrence of a weight of size at least \(2E\), so has sum at most \(L-2E=A_+=t-E\). This argument counts occurrences, not distinct weight values. Thus every subset sum has distance at least \(E\) from \(t\), and \(L\) has distance exactly \(E\).
+\end{proof}
+
+\begin{corollary}[Aggregate lower bounds]\label{cor:min}
+Under the hypotheses of Theorem \ref{thm:class}, every extremizer satisfies
+\[
+ V\ge 2m(m-1)h,
+\]
+and every mixed extremizer satisfies
+\[
+ V\ge4(m-1)^2h .
+\]
+Both bounds are sharp for every fixed \(K,f,p,m\) in the indicated domains.
+\end{corollary}
+\begin{proof}
+The first lower bound follows from \(v_i=2h+u_i\ge2E\).
+In the mixed case \(A_+\ge(m-1)U\) and \(A_-\ge A_++U\ge mU\). Therefore
+\[
+ V=2mh+A_++A_-\ge2mh+(2m-1)U=4(m-1)^2h.
+\]
+Attainment is proved in the next section.
+\end{proof}
+
+\section{Split attainment at fixed parameters}
+Let \(F(r)=r^2+Tr+D=N(r+\omega)\). At a split prime this polynomial has two distinct simple roots modulo \(p\). For every positive integer \(u\), either root can be lifted to an integer \(r\) with \(\vp(F(r))=u\). To see exactness, let \(\rho,\rho^{\prime}\) be the two \(p\)-adic roots of the minimal polynomial of \(\omega\). Choose an integer \(r\equiv-\rho\pmod {p^u}\) but \(r\not\equiv-\rho\pmod {p^{u+1}}\). Then \(F(r)=(r+\rho)(r+\rho^{\prime})\), with valuations \(u\) and zero, respectively. Such an integer exists also for \(p=2\), since the roots are distinct modulo \(p\). The element \(f(r+\omega)\) is globally primitive in the adapted basis. It has ambient content \(h\), norm weight \(2h+u\), and its normalized residual depth \(u\) is supported at the selected split prime.
+
+For \(m\ge3\), take all \(m\) factors with depth \(U\) at the same prime. Their weights are all \(2E\) and \(t=E\), so Theorem \ref{thm:class} proves attainment and equality in the first aggregate bound. For \(m=2\), take both depths equal to one at the same prime. Their content is \(h\) and each weight exceeds \(2h\), giving discrepancy \(h\). Thus the bound of Theorem \ref{thm:split} is sharp also for two factors. For \(h=0\), the bound zero is attained by a list of units.
+
+For the mixed bound, take \(m-1\) factors of depth \(U\) at one prime, and a single factor of depth \(mU\) at the other. Then
+\[
+ (v_1,\ldots,v_m)=(2E,\ldots,2E,2(m-1)E),
+ \qquad t=(2m-3)E.
+\]
+The structural criterion holds, and the total weight is \(4(m-1)^2h\). For positive \(h\), all these witnesses have positive norm valuations and are globally primitive. This proves Corollary \ref{cor:min} and the all-positive split assertion.
+
+\begin{lemma}[Maximal-order benchmark]\label{lem:benchmark}
+At a split prime, for any prescribed nonnegative integers \(v_1,\ldots,v_m\), the contents in \(\OO\) of products of nonzero locally primitive elements of \(\OO\) with those norm valuations form exactly \(B(\mathbf v)\).
+\end{lemma}
+\begin{proof}
+Each locally primitive element in \(\OO\) has its valuation supported in at most one component of the split completion, so its product content is a balanced subset sum by \eqref{eq:product} with all \(c_i=0\). Conversely choose a subset of indices, assign each positive weight to the corresponding one of the two primes, and use the exact-depth lift above with \(f=1\). For a zero weight use the element \(1\), including at \(p=2\). All selected elements are locally primitive in \(\OO\) and realize the specified weight vector. The formula for product content then realizes the selected balanced subset sum.
+\end{proof}
+Thus the benchmark concerns hypothetical maximal-order factors of the same norm valuations, not the given factors in a nonmaximal order.
+
+\begin{remark}
+For split \(p\), \(m\ge3,h>0\), put \(E=(m-1)h\) and \(U=2(m-2)h\). A homogeneous family of \(m\) copies of \(f(r+\omega)\), with \(u=\vp(F(r))\), is extremal exactly when \(u\ge U\). When \(u>0\), \(t=E\) and the subset sums are the multiples of \(2h+u\) from zero to \(m(2h+u)\). At \(u=U-1>0\), the nearest positive multiple is \(2E-1\), so the discrepancy is \(E-1\). Where depth zero is realizable, the gap lemma gives \(\delta\le h<E\), also consistent with the threshold (for split \(p=2\) the polynomial \(F\) vanishes on both residues). No general formula using just the first positive multiple is asserted away from the threshold.
+\end{remark}
+
+\section{Nonsplit primes}
+\begin{theorem}\label{thm:nonsplit}
+Let \(p\) be inert or ramified, \(m\ge2\), \(h\ge0\), and \(\alpha_i\in R\setminus\{0\}\) satisfy \(t(\alpha_i)=0\). Then \(\delta\le h\), and the bound is sharp for fixed \(K,f,p,m\), \(m\ge2\). If \(h\ge1\), the bound can be attained by globally primitive factors with positive norm valuations.
+\end{theorem}
+\begin{proof}
+For a locally primitive factor \(\alpha\), write \(\alpha=p^c\gamma\) in \(\OO\), where \(\gamma\notin p\OO\) and \(c\le h\). At an inert prime the residual norm has valuation zero; at a ramified prime it has valuation zero or one, since \(p\OO=\mathfrak P^2\) and the residue degree is one. Thus \(v(\alpha)\le2h\) or \(2h+1\), respectively. Lemma \ref{lem:gap} proves the upper bound. When \(h=0\), the bound is zero and a list of units suffices.
+
+Assume \(h\ge1\). For clarity, in the constructions below write \(g(r)=r+\omega\) and choose actual factors \(fg(r)\). The identities
+\[
+ g(r)g(-r-T)=-F(r),\quad
+ g(0)g(1-T)=-D+\omega
+\]
+follow by multiplication. Each factor is globally primitive. We specify products of the residual factors \(g(r)\); multiplication by \(f^m\) then gives the actual product in \(R\).
+
+\emph{Inert case.} Since the reduced polynomial is irreducible, every \(F(r)\) is a \(p\)-unit. All weights are \(2h\). For even \(m=2q\), use \(q-1\) pairs \(g(0),g(-T)\), followed by \(g(0),g(1-T)\). The residual product is a unit scalar times \(-D+\omega\), so \(t=(m-1)h\) by its unit second coefficient. For odd \(m=2q+1\), use \(q-1\) of those conjugate pairs followed by \(g(0),g(1-T),g(D-T)\). The triple is the scalar \(-D(D+1-T)\), a \(p\)-unit by irreducibility (equivalently its three factors are units). Hence \(t=mh\). In both parities \(t\) is an odd multiple of \(h\) between consecutive subset sums, which are multiples of \(2h\). Thus \(\delta=h\).
+
+\emph{Ramified case.} By Dedekind--Kummer, \(F\) has a repeated root modulo \(p\). Choose an integer representative \(r\). Since \(p\mid F(r)=N(g(r))\), the element \(g(r)\) lies in the unique prime above \(p\); it does not belong to \(p\OO\) by its second coefficient one. It has prime-ideal valuation one. Its norm therefore satisfies \(F(r)=p\kappa\) with \(p\nmid\kappa\). The repeated root gives \(p\mid(2r+T)\); the identity \(F(r+x)=F(r)+x(2r+T)+x^2\) gives \(F(r+1)\equiv1\pmod p\). All these arguments include \(p=2\).
+
+For even \(m=2q\), use \(m-1\) copies of \(g(r)\) and one \(g(r+1)\). Their residual product has prime-ideal valuation \(m-1=2q-1\). After multiplication by \(f^m\), its ambient rational content is \(C=mh+q-1\), and after extracting \(p^C\) the normalized ambient element has prime-ideal valuation one. In its integral coordinates \(a+b\omega\), the coefficient \(b\) is a \(p\)-unit: otherwise membership in the prime would force \(p\mid a\), contradicting ambient primitivity. In the adapted order basis, the second coefficient of the actual product is \(p^C b/f\), of valuation \(C-h<C\), while the first has valuation at least \(C\). Hence \(t=C-h=(m-1)h+q-1\).
+
+For odd \(m=2q+1\), use \(q-1\) pairs \(g(r),g(-r-T)\), and the triple \(g(r),g(-r-T+p),g(\kappa-r-T)\). Direct multiplication gives
+\[
+ g(r)g(-r-T+p)=p\,g(r-\kappa),\qquad
+ g(r)g(-r-T+p)g(\kappa-r-T)=-pF(r-\kappa).
+\]
+Here \(F(r-\kappa)\equiv \kappa^2\not\equiv0\pmod p\); the first two triple factors have valuation-one norms, since \(F(-r-T+p)=F(r-p)\equiv F(r)\pmod {p^2}\), and the third is a norm unit. The residual product is an integer scalar of \(p\)-valuation \(q\); the actual product has \(t=mh+q\).
+
+In both ramified constructions the norm weights consist of \(m-1\) copies of \(w=2h+1\) and one \(w-1=2h\). All subset sums have the form \(kw\) (omitting the smaller weight) or \(kw-1\) (including it), for the corresponding allowed cardinalities \(k\). In the even case \(t\) lies midway between \((q-1)w\) and \(qw-1\); in the odd case it lies midway between \(qw\) and \((q+1)w-1\). Both endpoint sums are realized, and none lies in the open gap of length \(2h\). Hence \(\delta=h\) by \eqref{eq:sym}. Every actual factor has positive norm valuation.
+\end{proof}
+
+\section{Examples, relation to earlier work, and scope}
+For \(K=\Q(i)\), \(p=f=5\), \(m=3\), take three copies of \(5(7+i)\). Since \(N(7+i)=50\), the weights are \(4,4,4\); the split bound is attained at \(t=2\) and \(V=12\). For a mixed profile take \(5(7+i),5(7+i),5(1068+i)\). Since \(1068^2+1=73\cdot5^6\) and \(1068\equiv-7\pmod5\), the depths are two, two and six at the indicated opposite roots, giving weights \(4,4,8\), content \(6\), and discrepancy \(2\). The aggregate minimum is then \(16\). The difference between the two minima comes from the necessary imbalance in Theorem \ref{thm:class}, not from a new arithmetic of ideals.
+
+The ideal normal form, extension and invertibility laws used in this comparison are classical; see Butts and Pall \cite[Corollary 4.2.1, Theorems 4.5--4.7, (5.1), Lemma 5.1]{BP68}. Their later paper \cite[Lemma 3, Theorems 1--2]{BP72} gives the two-ideal product law and counts of precise divisors. The proof of their Theorem 2 treats odd primes in detail and sketches the changes for \(p=2\). For the element-level comparison, a primitive invertible ideal \([p^a,z+\omega_R]\) of positive norm exponent \(a\) at a conductor prime, with \(\omega_R\) an adapted order generator, is generated locally at \(p\) by \(z+\omega_R\): by the classical invertibility criterion, this element has exact norm valuation \(a\), and equality of local indices gives equality of the two localized ideals. This argument does not assert global principality. The pair laws substantially anticipate the unrestricted two-factor calculation, and the induction remark shows how the split upper bound follows from the two-factor bound. Our direct proof includes \(p=2\) independently of the scope of the historical counting proof.
+
+The focus here is the equality classification for \(m\ge3\), the explicit attaining profiles and the two aggregate minima. The classical product law by itself does not constitute that classification. We make no assertion that no earlier equivalent result exists. The separate small-prime aggregate optimization for \(m=2\) is outside the present statement of Corollary \ref{cor:min}. No claim about irreducible factors, prescribed global norms, higher-degree fields, or nonmaximal ambient bases is made.
+
+\section*{Formalization and research disclosure}
+The companion coordinate development in Lean 4 (v4.34.1) and Mathlib proves statements for integer pairs \((a,b)\) representing \(a+fb\omega\), with explicit polynomial multiplication, norm, gcd-based content and balanced partition distance; it is not merely an abstract model of valuation inequalities. The coordinate bounds, attaining constructions, split structural equivalence and aggregate minima are formalized under the corresponding coordinate hypotheses. A separate development proves the positive-conductor split scalar maxima, the unrestricted aggregate lower bound and attainment for actual order elements with a supplied integral basis and integral algebra norm. The complete identification with prime-ideal orientations, the full local completion interpretation, and the actual-order nonsplit transport have not been machine-checked in that development. The local arguments here are conventional proofs. The maximal-order benchmark lemma, induction remark and numerical examples are not claimed as separately formalized results. Formal checking certifies the formal declarations; fidelity to the printed statements is a separate mathematical comparison. The formalization sources and review records are retained privately; they are not part of this preprint. A portable public formal companion is not provided. The author used AI assistance extensively for exploration, proof development, formalization, literature search and drafting. The mathematical content was checked in AI-assisted reviews; this preprint has not undergone human peer review. Historical originality and priority are not established.
+
+\begin{thebibliography}{9}
+\bibitem{BP72} H. S. Butts and G. Pall, Ideals not prime to the conductor in quadratic orders, \emph{Acta Arith.} 21 (1972), 261--270. \href{https://doi.org/10.4064/aa-21-1-261-270}{doi:10.4064/aa-21-1-261-270}.
+\bibitem{BP68} H. S. Butts and G. Pall, Modules and binary quadratic forms, \emph{Acta Arith.} 15 (1968), 23--44. \href{https://doi.org/10.4064/aa-15-1-23-44}{doi:10.4064/aa-15-1-23-44}.
+\bibitem{BGR} J. Brantner, A. Geroldinger and A. Reinhart, On monoids of ideals of orders in quadratic number fields, \href{https://arxiv.org/abs/1901.04528v2}{arXiv:1901.04528v2} (2019).
+\end{thebibliography}
+\end{document}
+
