@@ -5,6 +5,8 @@ type: article
 authors:
   - family-names: Nestorov
     given-names: Ivan
+    orcid: "https://orcid.org/0009-0006-7940-9539"
 version: "1.0"
 date-released: 2026-12-17
 repository-code: "https://github.com/VolMax-Studio/qpc-extremal-content"
+doi: "10.5281/zenodo.25336178"

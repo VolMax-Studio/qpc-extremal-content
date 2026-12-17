@@ -12,4 +12,6 @@ Run `pdflatex -interaction=nonstopmode -halt-on-error main.tex` twice with a sta
 ## Citation
 Ivan Nestorov (2026), *Sharp Content Discrepancy Bounds in Quadratic Orders and Extremizers at Split Primes*, preprint, version 1.0.
 
-The author has not selected a reuse license for this repository. Public access does not itself grant a reuse license.
+The published PDF is available under CC BY 4.0 at Zenodo. No separate software or source-code reuse license is granted for this repository.
+
+**Published preprint:** [https://doi.org/10.5281/zenodo.25336178](https://doi.org/10.5281/zenodo.25336178).
