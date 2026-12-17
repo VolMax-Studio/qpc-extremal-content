@@ -1,0 +1,246 @@
+{
+  "foundation_commit": "331bb5aaeae3f30de47a63f5462b8fbc25fb5446",
+  "coordinate_manifest_sha256": "056d4c54e6c350d042f08df414f12a2c3e7fa821e32aff9c98ab45ebaca7a47d",
+  "files": [
+    {
+      "path": "QpcMulti.lean",
+      "sha256": "928daa2d0a8215e6b6844ec49ed2e4fca51e02076f757a32447ff485eb250390",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/BalancedPartition.lean",
+      "sha256": "e5e80f203740aa5440b6d0b36085cd2816bc404f1667a67e44abea9969dda7ab",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/ExtremalThreshold.lean",
+      "sha256": "af1502f8daf1858074b9ba555c3f21c5b7155c799faa3520725669db84ad78da",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/FixedOrderSharpness.lean",
+      "sha256": "489552a75af9ad2f277f0717e3143430468fb5b78692a2fcdbc502e986ce36f5",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/GeneralDefect.lean",
+      "sha256": "17daf41fb4408bf536110c93715cfb203ecde225fc18e8782b8593105ee703da",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/InertSingularAttainment.lean",
+      "sha256": "ad178da3937e14a024320ed3819aa256d96beb0b9217f0164563fca7b629499a",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/LocalValuation.lean",
+      "sha256": "b652aa451f75d718579e9d3962057cc05b53d8ee40e61b559a4186bad34892c2",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/NonsplitUpper.lean",
+      "sha256": "af39568b562873dae01fa6c1626c1bf7ee5c46f378fcb52ed7c37facb74158f2",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/Normalization.lean",
+      "sha256": "5b5d658ea5f370446b443bf2e02958f67ce83fe43abb6da7b6d22ad57723a9eb",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/OrderContent.lean",
+      "sha256": "71a64048026fca095ecfbddee6f1d2b875c63fb497c5fe7bbfd95af34cba1975",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/QpcMultiSharp.lean",
+      "sha256": "91cdc8dcf711415bb8ccc38487cf7585b5ddbf5cd6f4905a72f28e857529087e",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/QpcMultiUpper.lean",
+      "sha256": "7674bee3d43c18623aec5805f5049505357c656a2b078db0becff04be5a1274a",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/RamifiedSingularAttainment.lean",
+      "sha256": "560a804b9a8d478bda629a73d513bfcc4421fbdae83137aeef8a650fd30495ae",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/SemanticControls.lean",
+      "sha256": "45007dd0a32b532b708d3f9d7233afa72c6ff430ac51d96889470ef882d73e5f",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/Sharpness.lean",
+      "sha256": "b6d52223c06fd9761879d5bf37911cf11ac382c773b4bac71be38c75a7577808",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/SingularAttainment.lean",
+      "sha256": "f3c6b1c493df67b314470e23fec6563544565cf301a738edb1c8ca8ac241ec1c",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/SplitCoordinateClosureS16.lean",
+      "sha256": "c8704c5a315679b4cb0ad0d177532a8da5c98b557c016795f9f3c387353207f7",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/SplitExtremizerS14.lean",
+      "sha256": "8b27187809beb528105a0f0ff03d873b65ce44efffcd19c82dec64818b476e0e",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/SplitExtremizerThreshold.lean",
+      "sha256": "7cfa507ca70652f1a18bb907f3870a09ab50a62ce0c2f0bd5e2844ee6390e760",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/SplitMixedAttainmentS15.lean",
+      "sha256": "90cdf9b36bdf3e4f0054c66c3717edb1dc12118ea69ae917cf950d8d34b0c59e",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/SplitUpper.lean",
+      "sha256": "45315f96ef9fa000851746bcf0a0e7391117cb6e26a62ca56f2ec84c5ca25405",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QpcMulti/UniversalAttainment.lean",
+      "sha256": "78394cd4b758d739f249c3057a91c1cc3d8af69bf55302b5f19127566b8066db",
+      "origin": "S0.16"
+    },
+    {
+      "path": "QuadraticPowerContent.lean",
+      "sha256": "bb2f3ab282ea00df37d7fb2ce2e4525beff9a8a90bba3a46893ddd8ffbbc4931",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/Basic.lean",
+      "sha256": "0818a9e185f7a2dbcf7d75662abb195dd138b30b9a289ace0970ef5f9ec31eff",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/Composition.lean",
+      "sha256": "752168f24b10baed15c23290db02447f06ccc8b4b031ca26809eaacb681de96a",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/ConductorBound.lean",
+      "sha256": "3506a5d157bfcf62350242182349b5cb35f48bc582bb0eda0766fef3786b7be8",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/ConductorClassification.lean",
+      "sha256": "dc4c32584c5d9cd03eb66774c0a096cf6b1911909104c3bc51085010a82d3929",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/ConductorCoordinates.lean",
+      "sha256": "a06106985302abf3786205fec9491f9cde41cea292841b383dff0c3b93517790",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/Counterexamples.lean",
+      "sha256": "c99963a1095cd54e7019a26030a57ebc07b13bf742cc21c30e375b5b310023f4",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/GCDIdentity.lean",
+      "sha256": "2cc20fa2d146ba40632aa7ab719e99dea0a3254b2358d23e404b29ff80b66d9b",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/LocalValuation.lean",
+      "sha256": "8998851047573b97770cfc12dacbbfcf0e79ad89c1729fca3a9a24a26b9938b8",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/MaximalOrder.lean",
+      "sha256": "e93984cd57c2c42bc223eb4c3e44fa3d8955f8a00d4aa83418b9f7593a522843",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/MixedPower.lean",
+      "sha256": "2da7a1244308fa7b2b012d854fb5cece2d0a8c1693bce4f6d72821183f80ed39",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/Normalization.lean",
+      "sha256": "b135247808916cdce7d812c1c9ba6f0d68e2277bde0ad1db7cb4c7d3252d42f9",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/PowerContent.lean",
+      "sha256": "b40638a1a63d9931da081c7187540c7d65edd1b2d9c9eddae49f99cf4fb25aa9",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/QuadraticNorm.lean",
+      "sha256": "6ae2868928cd2dadaf139f0dbc4b8bad9cea3e1faa08b1f0a6631f025567c3f1",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContent/ResidueCorrection.lean",
+      "sha256": "5c7538ceb79e6d545bbd0de16dbb817d6642ba030912442e6a8b93e5e16d6fe9",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContentAbstract.lean",
+      "sha256": "e667a6884bb06a2275b520dd8583c5aaf83c391a1fe00d1cca1cd5c1bd7b3c90",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContentAbstract/AbstractC0Exact.lean",
+      "sha256": "d8c85f1301568b78e5c9ff545ac0cbb386bdf886411e23487333cdf30fb3423f",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContentAbstract/AbstractC1Sharpness.lean",
+      "sha256": "6636ee8ff1d59298cdf83897200d43e197720132de287ba47a3173f94758879d",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContentAbstract/AbstractTheorems.lean",
+      "sha256": "1faa1ce068df0f1c975e2c0a2b676120f32b609279109c131c027bd6c384c33b",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContentAbstract/DedekindContent.lean",
+      "sha256": "893722d6d88561f7e71338b161dabcee8ded92665bc9fcb433d185df003a7fec",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContentAbstract/OrderLocalization.lean",
+      "sha256": "a534649c4ca9a232d78c8676bc9643cdbff79133e768602a7b470681f232a1d9",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContentAbstract/PrimeBridge.lean",
+      "sha256": "72ce9b51811b7a883a0715882f22393ca1616db80228f0d47ade99df8fe7dbfd",
+      "origin": "S1-E"
+    },
+    {
+      "path": "QuadraticPowerContentAbstract/QuadraticOrderEquiv.lean",
+      "sha256": "73618111802c8151910a33c88e13e7669812bafe3e35585c3e092162449e1868",
+      "origin": "S1-E"
+    },
+    {
+      "path": "checks/REVIEW_SWEEP_S16.lean",
+      "sha256": "cddf13031c480466df7c82049b9a7c4f3ac0e1c4cad36d724053750cfe5926c9",
+      "origin": "S0.16"
+    },
+    {
+      "path": "checks/SHARPNESS_CONTROLS_S16.lean",
+      "sha256": "5f5f90b517e258c7f2991e9b2c7b623a17dd29d3e3fa30ebdbd7e4a0cd049ea6",
+      "origin": "S0.16"
+    },
+    {
+      "path": "checks/THEOREM_SIGNATURE_AUDIT_S16.lean",
+      "sha256": "77fd8fb070fcf4c81cf34118253f7d3882e7fb24cb0bca812d50be34097978b9",
+      "origin": "S0.16"
+    }
+  ]
+}

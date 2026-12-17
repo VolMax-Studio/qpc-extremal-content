@@ -1,0 +1,16 @@
+import QpcMulti
+#check QpcMulti.split_extremizer_characterization_s16
+#check QpcMulti.split_extremizer_aggregate_lower_s16
+#check QpcMulti.split_extremizer_aggregate_attained_s16
+#check QpcMulti.mixed_extremizer_total_norm_lower_s16
+#check QpcMulti.mixed_extremizer_total_norm_attained_s16
+#check QpcMulti.homogeneous_actual_extremizer_iff_s16
+#check QpcMulti.split_exact_maximum_fixed
+#check QpcMulti.inert_singular_exact_maximum
+#check QpcMulti.ramified_singular_exact_maximum
+#print QpcMulti.MixedExtremizerWitness
+#print QpcMulti.HomogeneousSplitWitness
+#print QpcMulti.SingularWitness
+#print axioms QpcMulti.split_extremizer_characterization_s16
+#print axioms QpcMulti.mixed_extremizer_total_norm_attained_s16
+#print axioms QpcMulti.split_extremizer_aggregate_attained_s16

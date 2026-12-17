@@ -1,0 +1,83 @@
+import QpcMulti
+open QpcMulti
+
+#check ramified_root_exact_data
+#check ramified_residual_pair_identity
+#check ramified_residual_shift_identity
+#check ramified_residual_triple_product
+#check ramified_reference_mem_iff
+#check ramified_singular_even
+#check ramified_singular_odd
+#check ramified_singular_attainment
+#check ramified_singular_exact_maximum
+#check split_singular_exact_maximum
+
+#print axioms ramified_root_exact_data
+#print axioms ramified_singular_even
+#print axioms ramified_singular_odd
+#print axioms ramified_singular_attainment
+#print axioms ramified_singular_exact_maximum
+#print axioms split_singular_exact_maximum
+
+#check actualDistance_eq_lower_against_reference
+#check subsetSums_mem_of_mem
+#check referenceMem_singleton_balanced
+#check total_sub_mem_pos
+#check singleton_extremizer_weight_ge
+#check each_eq_bound_of_sum_eq
+#check split_one_orientation_extremizer_threshold
+#print axioms actualDistance_eq_lower_against_reference
+#print axioms homogeneous_distance_one_below_threshold
+#print axioms split_one_orientation_extremizer_threshold
+#check orderMul_comm_s14
+#check orderMul_coord_identities_s14
+#check orderContentVal_mul_le_left_s14
+#check referenceMem_two_min_s14
+#check two_factor_content_bound_s14
+#check split_two_factor_extremizer_threshold_s14
+#check split_one_orientation_extremizer_full_s14
+#check split_both_orientation_extremizer_threshold_s14
+#check split_zero_residual_le_h_s14
+#check sum_ge_length_mul_s14
+#check concrete_split_extremizer_threshold_s14
+#check aggregate_split_extremizer_sum_s14
+#print axioms orderContentVal_mul_le_left_s14
+#print axioms split_two_factor_extremizer_threshold_s14
+#print axioms split_both_orientation_extremizer_threshold_s14
+#print axioms concrete_split_extremizer_threshold_s14
+#print axioms aggregate_split_extremizer_sum_s14
+
+#check exact_depth_root_exists_oriented_s15
+#check homogeneous_normalized_coordinates_s15
+#check homogeneous_orientation_s15
+#check mixed_split_attainment_s15
+#check split_extremizer_equality_structure_s15
+#check mixed_gap_s15
+#check mixed_order_content_closed_s15
+#check mixed_split_closed_form_s15
+#check split_both_orientation_equality_structure_s15
+#check split_both_orientation_equality_structure_unordered_s15
+#print axioms exact_depth_root_exists_oriented_s15
+#print axioms mixed_split_attainment_s15
+#print axioms split_extremizer_equality_structure_s15
+#print axioms split_both_orientation_equality_structure_s15
+#print axioms split_both_orientation_equality_structure_unordered_s15
+
+#check splitOneOrientationS16
+#check splitBothOrientationOrderedS16
+#check splitStructuralS16
+#check split_one_orientation_sufficiency_s16
+#check split_both_orientation_sufficiency_ordered_s16
+#check split_structural_necessity_s16
+#check split_structural_sufficiency_s16
+#check split_extremizer_characterization_s16
+#check split_extremizer_aggregate_lower_s16
+#check mixed_extremizer_total_norm_lower_s16
+#check mixed_extremizer_total_norm_attained_s16
+#check split_extremizer_aggregate_attained_s16
+#check homogeneous_actual_extremizer_iff_s16
+#print axioms split_extremizer_characterization_s16
+#print axioms mixed_extremizer_total_norm_lower_s16
+#print axioms mixed_extremizer_total_norm_attained_s16
+#print axioms split_extremizer_aggregate_attained_s16
+#print axioms homogeneous_actual_extremizer_iff_s16

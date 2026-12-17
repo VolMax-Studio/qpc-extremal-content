@@ -1,0 +1,23 @@
+import QpcMulti.BalancedPartition
+import QpcMulti.GeneralDefect
+import QpcMulti.Normalization
+import QpcMulti.LocalValuation
+import QpcMulti.QpcMultiUpper
+import QpcMulti.NonsplitUpper
+import QpcMulti.QpcMultiSharp
+import QpcMulti.ExtremalThreshold
+import QpcMulti.SemanticControls
+
+import QpcMulti.SplitUpper
+import QpcMulti.Sharpness
+import QpcMulti.FixedOrderSharpness
+
+import QpcMulti.UniversalAttainment
+import QpcMulti.SingularAttainment
+import QpcMulti.InertSingularAttainment
+import QpcMulti.RamifiedSingularAttainment
+import QpcMulti.SplitExtremizerThreshold
+import QpcMulti.SplitExtremizerS14
+
+import QpcMulti.SplitMixedAttainmentS15
+import QpcMulti.SplitCoordinateClosureS16
