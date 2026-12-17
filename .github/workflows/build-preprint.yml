@@ -1,0 +1,35 @@
+name: Build preprint
+on:
+  push:
+    paths:
+      - main.tex
+      - .github/workflows/build-preprint.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install TeX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends texlive-latex-base texlive-latex-recommended texlive-fonts-recommended poppler-utils
+      - name: Compile and verify
+        run: |
+          set -eu
+          sha256sum -c SHA256SUMS
+          pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
+          pdflatex -no-shell-escape -interaction=nonstopmode -halt-on-error main.tex
+          pdfinfo main.pdf
+          test "$(pdfinfo main.pdf | awk '/^Pages:/{print $2}')" = 7
+          mkdir build
+          cp main.pdf build/QPC-preprint-v1.0.pdf
+          cp main.log build/
+          (cd build && sha256sum QPC-preprint-v1.0.pdf > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qpc-preprint-pdf
+          path: build/
